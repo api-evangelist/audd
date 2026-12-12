@@ -66,21 +66,29 @@
 
 AudD is a music recognition service. Its REST API identifies songs from short audio clips, uploaded files or URLs on api.audd.io, scans audio and video files of any length on the enterprise endpoint (enterprise.audd.io), monitors live audio streams with results delivered by callback or longpoll, and adds an account's own tracks to a custom catalog (special access). Matches return track metadata (artist, title, album, ISRC) with optional Apple Music, Spotify, Deezer and MusicBrainz data.
 
-**Areas:** Music · Music Recognition · Audio · Fingerprinting
+**Areas:** Music · Music Recognition · Audio · Fingerprinting · Audio Identification · Content Analysis · Copyright Protection · Stream Monitoring · API
 
 ## AudD on APIs.io
 
 Everything profiled for AudD is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/audd/](https://apis.io/providers/audd/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (5)
 
-- [AudD Recognition API](https://apis.io/apis/audd/audd-recognition-api/) — Music recognition from a short clip, file or URL (api.audd.io), and the enterprise endpoint for audio and video files of any length (enterprise.audd.io).
 - [AudD Custom Catalog API](https://apis.io/apis/audd/audd-custom-catalog-api/) — Add your own tracks to a custom recognition catalog (special access).
 - [AudD Streams API](https://apis.io/apis/audd/audd-streams-api/) — Live audio stream monitoring - add and manage streams, with recognition results delivered by callback URL or longpoll.
+- [AudD Agent payments API](https://apis.io/apis/audd/audd-agent-payments-api/) — The Agent payments API from AudD — 3 operation(s) for agent payments.
+- [AudD Account API (OAuth) API](https://apis.io/apis/audd/audd-account-api-oauth-api/) — The Account API (OAuth) API from AudD, for account api (oauth).
+- [AudD Recognition API](https://apis.io/apis/audd/audd-recognition-api/) — The Recognition API from AudD, for recognition.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Audd Webhooks](https://apis.io/asyncapis/audd/audd-webhooks/)
 
 #### MCP servers (1)
 
@@ -92,7 +100,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Audd Agentic Access](https://apis.io/agentic-access/audd/audd-agentic-access/)
+- [AudD Agentic Access](https://apis.io/agentic-access/audd/audd-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [CustomCatalogUploadSuccessResponse](https://apis.io/schemas/audd/audd-custom-catalog-upload-success-response/)
+- [EnterpriseSuccessResponse](https://apis.io/schemas/audd/audd-enterprise-success-response/)
+- [ErrorResponse](https://apis.io/schemas/audd/audd-error-response/)
+- [GetCallbackUrlSuccessResponse](https://apis.io/schemas/audd/audd-get-callback-url-success-response/)
+- [GetStreamsSuccessResponse](https://apis.io/schemas/audd/audd-get-streams-success-response/)
+- [LongpollResponse](https://apis.io/schemas/audd/audd-longpoll-response/)
+- [RecognizeSuccessResponse](https://apis.io/schemas/audd/audd-recognize-success-response/)
+- [StreamMutationSuccessResponse](https://apis.io/schemas/audd/audd-stream-mutation-success-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Audd Context](https://apis.io/jsonld/audd/audd-context/)
 
 #### Collections (3)
 
@@ -102,30 +129,43 @@ Postman and Open Collection request collections.
 - [AudD Music Recognition API](https://apis.io/collections/audd/open-audd-recognition-api/)
 - [AudD Music Recognition Streams API](https://apis.io/collections/audd/open-audd-streams-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AudD API Rules](https://apis.io/rules/audd/audd-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Audd Authentication](https://apis.io/security/audd/audd-authentication/)
-- [Audd Domain Security](https://apis.io/security/audd/audd-domain-security/)
+- [AudD Authentication](https://apis.io/security/audd/audd-authentication/)
+- [AudD Domain Security](https://apis.io/security/audd/audd-domain-security/)
+- [AudD Vulnerability Disclosure](https://apis.io/security/audd/audd-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [AudD Scopes](https://apis.io/scopes/audd/audd-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Audd Plans Pricing](https://apis.io/plans/audd/audd-plans-pricing/)
+- [AudD Plans Pricing](https://apis.io/plans/audd/audd-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Audd Rate Limits](https://apis.io/rate-limits/audd/audd-rate-limits/)
+- [AudD Rate Limits](https://apis.io/rate-limits/audd/audd-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Audd Finops](https://apis.io/finops/audd/audd-finops/)
+- [AudD Finops](https://apis.io/finops/audd/audd-finops/)
 
 ## Where to find this API
 
@@ -133,22 +173,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://audd.io/)
 - [Documentation](https://docs.audd.io/)
+- [Getting started](https://docs.audd.io/mcp)
+- [API reference](https://audd.io/llms.txt)
+- [Pricing](https://audd.io/pricing/)
+- [Terms of service](https://audd.io/terms/)
+- [Privacy policy](https://audd.io/privacy/)
 - [GitHub](https://github.com/AudDMusic)
+- [Status](https://status.audd.io/)
 
 ## API Evangelist rating
 
-**Kin Score 26.4** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 30.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 70.0 |
-| Contract quality | 49.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 76.7 |
+| Contract quality | 59.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 57.0** — agent-ready (gated down from agent-native)
+**Agent readiness 59.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -173,8 +219,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/audd/](https://apis.io/providers/audd/).
 
