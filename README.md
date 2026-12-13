@@ -74,11 +74,11 @@ Everything profiled for AudD is published on APIs.io rather than in this reposit
 
 ### APIs (5)
 
-- [AudD Custom Catalog API](https://apis.io/apis/audd/audd-custom-catalog-api/) — Add your own tracks to a custom recognition catalog (special access).
-- [AudD Streams API](https://apis.io/apis/audd/audd-streams-api/) — Live audio stream monitoring - add and manage streams, with recognition results delivered by callback URL or longpoll.
-- [AudD Agent payments API](https://apis.io/apis/audd/audd-agent-payments-api/) — The Agent payments API from AudD — 3 operation(s) for agent payments.
 - [AudD Account API (OAuth) API](https://apis.io/apis/audd/audd-account-api-oauth-api/) — The Account API (OAuth) API from AudD, for account api (oauth).
 - [AudD Recognition API](https://apis.io/apis/audd/audd-recognition-api/) — The Recognition API from AudD, for recognition.
+- [AudD Agent payments API](https://apis.io/apis/audd/audd-agent-payments-api/) — The Agent payments API from AudD, for agent payments.
+- [AudD Custom catalog API](https://apis.io/apis/audd/audd-custom-catalog-api/) — The Custom catalog API from AudD, for custom catalog.
+- [AudD Streams API](https://apis.io/apis/audd/audd-streams-api/) — The Streams API from AudD, for streams.
 
 ### Published properties
 
